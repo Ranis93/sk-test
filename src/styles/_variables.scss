@@ -1,0 +1,27 @@
+// Colors
+$primary-color: #2563eb;
+$primary-hover: #1d4ed8;
+$text-color: #1f2937;
+$text-light: #6b7280;
+$light-bg: #f8fafc;
+$dark-bg: #1f2937;
+$border-color: #d1d5db;
+$error-color: #dc2626;
+$success-color: #16a34a;
+
+// Breakpoints
+$mobile: 768px;
+$tablet: 1024px;
+
+// Mixins
+@mixin mobile {
+  @media (max-width: #{$mobile}) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: #{$tablet}) {
+    @content;
+  }
+}
